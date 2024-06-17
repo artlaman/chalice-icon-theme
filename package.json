@@ -60,7 +60,7 @@
     "vscode:prepublish": "shadow-cljs release extension"
   },
   "devDependencies": {
-    "shadow-cljs": "2.8.93"
+    "shadow-cljs": "2.28.9"
   },
   "repository": {
     "type": "git",
