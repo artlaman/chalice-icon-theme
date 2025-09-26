@@ -116,6 +116,7 @@
   "file": "document.inverse",
   "fileNames": {
     "makefile": "script.inverse",
+    "justfile":  "script.inverse",
     "dockerfile": "script.inverse"
   },
   "fileExtensions": {
